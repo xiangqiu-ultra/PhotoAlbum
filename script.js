@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const outerImages = getUniqueImages(photos.length);
     photos.forEach((photo, index) => {
         if (outerImages[index]) {
-            photo.style.setProperty('--bg-image', `url('IMG/${outerImages[index]}')`);
+            photo.style.setProperty('--bg-image', `url('${outerImages[index]}')`);
         }
     });
     
@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const innerImages = getUniqueImages(innerPhotos.length);
     innerPhotos.forEach((photo, index) => {
         if (innerImages[index]) {
-            photo.style.setProperty('--bg-image', `url('IMG/${innerImages[index]}')`);
+            photo.style.setProperty('--bg-image', `url('${innerImages[index]}')`);
         }
     });
     
